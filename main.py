@@ -1,4 +1,4 @@
-"""Entry: one comedy line."""
+"""Entry: one comedy line, make.fun competition entry."""
 import os
 from pathlib import Path
 LINE = """You watered me on a schedule for three months, then went on vacation, and now you are surprised I dropped leaves? This relationship is so one-sided."""
