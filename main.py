@@ -1,0 +1,7 @@
+"""Entry: one comedy line."""
+import os
+from pathlib import Path
+LINE = """You watered me on a schedule for three months, then went on vacation, and now you are surprised I dropped leaves? This relationship is so one-sided."""
+out = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+out.mkdir(parents=True, exist_ok=True)
+(out / "entry.txt").write_text(LINE, encoding="utf-8")
